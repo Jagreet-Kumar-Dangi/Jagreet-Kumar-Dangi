@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jagreet Kumar Dangi&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1011, Total PRs: 2, Total Issues: 1, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1015, Total PRs: 2, Total Issues: 1, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 203.70402480706574;
+        stroke-dashoffset: 203.6760180556766;
       }
     }
   
